@@ -1,0 +1,68 @@
+ctrl + Return
+  zutty
+
+ctrl + {semicolon,apostrophe}
+  bspc node -f {next,last}.local.window.!hidden
+
+ctrl + alt +{o,i}
+  bspc node @/ --circulate {forward,backward}
+
+alt + r
+  bspc node @/ --rotate 90
+
+ctrl + {bracketleft,bracketright}
+  bspc node -s {prev,next}.local.tiled
+
+alt + {bracketleft,bracketright}
+  bspc node -s {prev.local.window.!hidden, next.local.window.!hidden}
+
+ctrl + {_,alt+ }{comma,period}
+  bspc {desktop -f,node -d} {prev,next}.local
+
+ctrl + space
+  bspc desktop -l next;
+
+ctrl + alt + space
+  /home/z/dot/bspwm/rz.sh
+
+ctrl + slash
+  /home/z/dot/bspwm/scratchy.sh
+
+ctrl + alt + slash
+  /home/z/dot/bspwm/scratchy.sh -x
+
+alt + shift + {comma,period}
+  bspc node -d {prev,next}
+
+alt + {_,shift + }{1-9,0}
+  bspc {desktop -f,node -d} '^{1-9,3}'
+
+alt + e
+  bspc node @/ --equalize
+
+alt + {h,j,k,l}
+  bspc node -f {west,south,north,east}
+
+alt + f
+  bspc node --state \~floating
+
+alt + s
+  bspc node -g sticky
+
+alt + plus
+  bspc node -z top 0 -1
+
+alt + underscore
+  bspc node -z top 0 1
+
+alt + minus
+  bspc node -z right -1 0
+
+alt + equal
+  bspc node -z right 1 0
+
+alt + shift + e
+  bspc node --close
+
+alt + shift + r
+  pkill -USR1 -x sxhkd

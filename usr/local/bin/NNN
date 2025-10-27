@@ -1,0 +1,4 @@
+#!/usr/bin/node
+const cl = console.log;
+
+cl(process.env)

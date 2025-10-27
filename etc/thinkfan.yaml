@@ -1,0 +1,47 @@
+sensors:
+  - hwmon: /sys/class/hwmon
+    name: nvme
+    indices: [1]
+
+  - hwmon: /sys/class/hwmon
+    name: amdgpu
+    indices: [1]
+
+  - hwmon: /sys/class/hwmon
+    name: k10temp
+    indices: [1]
+
+  - hwmon: /sys/class/hwmon
+    name: thinkpad
+    indices: [1, 2, 3, 4, 5, 6, 7, 8]
+
+  - hwmon: /sys/class/hwmon
+    name: iwlwifi_1
+    indices: [1]
+
+fans:
+  - tpacpi: /proc/acpi/ibm/fan
+
+#                                      Fan Levels
+# ┌──────────┬────────────────────────────────────────────────────────────────────────┐
+# │  Level   │                                 Effect                                 │
+# ├──────────┼────────────────────────────────────────────────────────────────────────┤
+# │0         │off                                                                     │
+# ├──────────┼────────────────────────────────────────────────────────────────────────┤
+# │2         │low speed                                                               │
+# ├──────────┼────────────────────────────────────────────────────────────────────────┤
+# │4         │medium speed                                                            │
+# ├──────────┼────────────────────────────────────────────────────────────────────────┤
+# │7         │maximum speed                                                           │
+# ├──────────┼────────────────────────────────────────────────────────────────────────┤
+# │auto      │default - automatic, the fan RPM is controlled by the BIOS              │
+# ├──────────┼────────────────────────────────────────────────────────────────────────┤
+# │full-speed│the maximum fan speed while being monitored                             │
+# ├──────────┼────────────────────────────────────────────────────────────────────────┤
+# │disengaged│even faster speed, where the controller does not monitor the fan speed  │
+# └──────────┴────────────────────────────────────────────────────────────────────────┘
+
+levels:
+  - [0, 0, 41]
+  - ["level auto", 40, 75]
+  - ["level disengaged", 70, 255]

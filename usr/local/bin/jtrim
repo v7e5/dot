@@ -1,0 +1,18 @@
+#!/usr/bin/node
+const cl = console.log
+
+import {readFileSync} from 'node:fs'
+
+const m = e => f[e?.constructor.name]?.(e) ?? e
+
+const f = {
+  String: e => e.trim(),
+  Object: e => Object.fromEntries(Object.entries(e).map(x => [x[0], m(x[1])])),
+  Array: e => e.map(m)
+}
+
+process.stdout.write(
+  JSON.stringify(
+    (a => f[a.constructor.name](a))(JSON.parse(readFileSync(0, 'utf-8')))
+  )
+)

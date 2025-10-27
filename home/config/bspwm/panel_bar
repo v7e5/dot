@@ -1,0 +1,44 @@
+#!/usr/bin/zsh
+set -euo pipefail
+
+tt=''; wm=''; tm=''; in=''; bt='';
+
+while read -r line ; do
+	case $line in
+		T*)
+      tt=$(echo -n ${line#?} | sed 's/ - \(GNU IceCat\|NVIM\)$//')
+      [[ $tt == *'+'*  ]] && in='%{R}' || in=''
+			;;
+		S*)
+			tm='%{F#1a4480}%{B#ffffff}'${line#?}'%{B-}%{F-}'
+
+      bt=$(</sys/class/power_supply/BAT0/capacity)
+      if [[ $(</sys/class/power_supply/BAT0/status) == 'Charging' ]]; then
+        bt='%{F#000000}%{B#00ff00}'${bt}
+      elif [[ $bt -lt 20 ]]; then
+        bt='%{F#ffffff}%{B#ff0000}'${bt}
+      else
+        bt='%{F#ffffff}%{B#0000ff}'${bt}
+      fi
+        bt=${bt}'%{F-}%{B-}'
+			;;
+		W*)
+			wm=''
+      DELIM=:
+      for item (${(ps:$DELIM:)${line#?}}); do
+				case $item in
+					[ou]*)
+            wm=${wm}'%{F#0000FF}%{B#00222C}#%{B-}%{F-}'
+            ;;
+					[FOU]*)
+            wm=${wm}'%{F#FFBE2E}%{B#00222C}#%{B-}%{F-}'
+            ;;
+          [f]*)
+            wm=${wm}'%{F#C0C0C0}%{B#00222C}#%{B-}%{F-}'
+            ;;
+        esac
+			done
+			;;
+	esac
+  echo '%{l}'${tt}'%{r}'${bt}${wm}${tm}${in}
+done

@@ -1,0 +1,9 @@
+#!/usr/bin/sh
+
+xrdb -merge -I$HOME ~/.Xresources
+
+unclutter --fork --timeout 1
+picom -b
+feh --no-fehbg --bg-scale 'background_image_file.jpg'
+sxhkd -m 1 &
+exec bspwm

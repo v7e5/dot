@@ -1,0 +1,13 @@
+scroll_left  C-h
+scroll_down  C-j
+scroll_up    C-k
+scroll_right C-l
+
+zoom_in  k
+zoom_out j
+zoom_default d
+zoom_fit f
+
+next_img l
+prev_img h
+render r

@@ -1,0 +1,9 @@
+#!/usr/bin/zsh
+set -euo pipefail
+
+rm -rf ~/.cache/mozilla > /dev/null 2>&1 || :
+fd --base-directory=${HOME}/.mozilla/icecat/ -HILg 'lock' -x rm -f
+fd --base-directory=${HOME}/.mozilla/icecat/ -HILg '.parentlock' -x rm -f
+
+TZ=UTC nohup /usr/lib/fucfox/icecat "$@" > ${HOME}/.local/x.log 2>&1 &; disown;
+exit

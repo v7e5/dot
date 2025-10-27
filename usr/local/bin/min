@@ -1,0 +1,22 @@
+#!/usr/bin/zsh
+set -euo pipefail
+
+[[ ${@} == '.' ]] && exit
+
+b=0;
+a=0;
+for f in ${@}; do
+  if [[ -f ${f} ]]; then
+    b=$(du -b ${f} | cut -f1);
+    esbuild \
+      --minify \
+      --legal-comments=none \
+      ${f} > ${f:r}'_min.'${f:e}
+
+    a=$(du -b ${f:r}'_min.'${f:e} | cut -f1);
+
+    echo  ${f}:${b}:${a}':'$((b-a))
+  fi
+done
+
+exit

@@ -1,0 +1,14 @@
+#!/usr/bin/lua
+
+t = {
+  buffer = true,
+  nowait = true,
+  unique = true,
+  silent = false,
+  script = false,
+  expr = false,
+  desc = nil,
+  remap = false,
+}
+
+print(t)

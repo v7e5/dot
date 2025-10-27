@@ -1,0 +1,11 @@
+*.swp
+.en
+.ex
+.git/
+.github/
+__pycache__/
+node_modules/
+.fdignore
+.env/
+RG_TMP_LF/
+*__RFX370/

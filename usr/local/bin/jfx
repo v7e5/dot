@@ -1,0 +1,31 @@
+#!/usr/bin/zsh
+set -euo pipefail
+
+if [[ -z ${@} ]]; then
+  /usr/local/bin/fmt/js/rm_cmt.js \
+    | /usr/bin/biome check --write --config-path /usr/local/bin \
+        --stdin-file-path='f.tsx' \
+    | /usr/local/bin/fmt/js/fx_export.js \
+    | sed -e 's/<\(\w\+\)\s\+\/>/<\1\/>/g' -
+else
+  /usr/local/bin/fmt/js/rm_cmt.js ${@}
+
+  /usr/bin/biome check --write \
+    --config-path /usr/local/bin ${@}
+
+  /usr/local/bin/fmt/js/fx_export.js ${@}
+
+  sed -i -e 's/<\(\w\+\)\s\+\/>/<\1\/>/g' ${@}
+fi
+
+exit
+
+#sed -i \
+#  -e 's/{\s\+/{/' \
+#  -e 's/\([^ ]\+\)\(\s\+\)}/\1\}/' \
+#  -e 's/<\([^/]\+\)\s\+\/>/<\1\/>/' \
+#  -e 's/\bfunction\b\s\+(/function(/' \
+#    ${@}
+#
+#
+#  -e 's/\s\+\/>/\/>/' 

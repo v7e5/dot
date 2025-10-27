@@ -1,0 +1,62 @@
+#!/usr/bin/zsh
+set -euo pipefail
+
+aastyle() {
+  astyle \
+    --add-braces \
+    --align-pointer=type \
+    --align-reference=name \
+    --attach-closing-while \
+    --break-blocks \
+    --break-one-line-headers \
+    --close-templates \
+    --delete-empty-lines \
+    --indent-continuation=0 \
+    --indent-labels \
+    --indent-after-parens \
+    --indent-namespaces \
+    --indent-preproc-block \
+    --indent=spaces=2 \
+    --indent-switches \
+    --lineend=linux \
+    --max-code-length=79 \
+    --max-continuation-indent=40 \
+    --min-conditional-indent=0 \
+    --pad-comma \
+    --pad-header \
+    --squeeze-lines=1 \
+    --squeeze-ws \
+    --style=java \
+    --suffix=none \
+    --unpad-brackets \
+    --unpad-paren \
+    ${2}
+}
+
+cspier() {
+  /home/z/.dotnet/tools/dotnet-csharpier \
+    --config-path /usr/local/bin/csharpier.json --fast ${2}
+}
+
+spcfx() {
+  sed -i -e 's/\s\+:/:/g' ${2}
+}
+
+rms() {
+  /usr/local/bin/fmt/cs/rm_cmt.js ${2}
+}
+
+typeset -A opts
+for k in ${(k)functions}; do
+  opts+=(["$k[1]"]=$k)
+done
+
+[[ -z ${@} ]] && \
+  paste -d ' ' <(print -l '\-'${(j:\n-:k)opts}) <(print -l $opts) && exit
+
+while getopts ${(j::k)opts} opt ${@}; do
+  $opts[$opt] ${@}
+done
+shift $(($OPTIND -1))
+
+exit

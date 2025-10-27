@@ -1,0 +1,20 @@
+#!/bin/zsh
+set -euo pipefail
+ 
+[[ ! -z $(xdo id -a topbar) ]] \
+  && echo 'panel already running' && exit 1
+
+rm -f /tmp/panel_fifo && mkfifo /tmp/panel_fifo
+
+xtitle -sf 'T%s\n' > /tmp/panel_fifo &
+clock -s -i 60 -f 'S%l:%M' > /tmp/panel_fifo &
+bspc subscribe all > /tmp/panel_fifo &
+
+/home/z/dot/bspwm/panel_bar < /tmp/panel_fifo \
+  | lemonbar -n topbar -p -o 0 -u 0 -g x12+0+0 -B '#000000' -F '#ffbe2e' -f \
+'fontformat=TrueType:family=Ubuntu Sans Mono:style=SemiBold:pixelsize=12:antialias=true:autohint=false:hinting=true:hintstyle=hintslight:lcdfilter=lcddefault:rgba=rgb'
+
+xdo above -t $(xdo id -N Bspwm -n root | sort | head -n 1) \
+  $(xdo id -m -a topbar)
+
+wait

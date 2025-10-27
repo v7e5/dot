@@ -1,0 +1,7 @@
+#!/usr/bin/zsh
+set -euo pipefail
+
+fstrim -Av && \
+/usr/bin/poweroff
+
+exit

@@ -1,0 +1,106 @@
+!Xft.dpi:157.3505121487356
+Xft.dpi:158
+
+Xft.autohint: false
+Xft.hinting: true
+Xft.hintstyle: hintslight
+Xft.antialias: true
+Xft.rgba: rgb
+Xft.lcdfilter: lcddefault
+
+Zutty.fontpath: /usr/share/fonts/ubuntu
+Zutty.font: UbuntuMono
+Zutty.fontsize: 12
+Zutty.geometry: 498x1066
+
+Zutty.altScroll: false
+Zutty.autoCopy: false
+Zutty.bg: #000000
+Zutty.fg: #ffffff
+!Zutty.cr: #ffbe2e
+Zutty.boldColors: true
+Zutty.border: 0
+Zutty.rv: false
+Zutty.showWraps: false
+Zutty.saveLines: 0
+
+Zutty.altSendsEscape: false
+Zutty.bellIsAudible: false
+Zutty.bellIsUrgent: false
+Zutty.modifyOtherKeys: 0
+Zutty.quiet: true
+Zutty.verbose: false
+
+
+scratchy.fontpath: /usr/share/fonts/ubuntu
+scratchy.font: UbuntuMono
+scratchy.fontsize: 12
+scratchy.geometry: 498x1066
+
+scratchy.altScroll: false
+scratchy.autoCopy: false
+scratchy.bg: #000000
+scratchy.fg: #ffffff
+!scratchy.cr: #ffbe2e
+scratchy.boldColors: true
+scratchy.border: 0
+scratchy.rv: false
+scratchy.showWraps: false
+scratchy.saveLines: 0
+
+scratchy.altSendsEscape: false
+scratchy.bellIsAudible: false
+scratchy.bellIsUrgent: false
+scratchy.modifyOtherKeys: 0
+scratchy.quiet: true
+scratchy.verbose: false
+
+!black
+Zutty.color0:       #1b1b1b
+Zutty.color8:       #000000
+!red
+Zutty.color1:       #fb5a47
+Zutty.color9:       #ff0000
+!green
+Zutty.color2:       #70e17b
+Zutty.color10:      #00ff00
+!yellow
+Zutty.color3:       #ffbe2e
+Zutty.color11:      #face00
+!blue
+Zutty.color4:       #97d4ea
+Zutty.color12:      #2491ff
+!magenta
+Zutty.color5:       #fd4496
+Zutty.color13:      #ff00ff
+!cyan
+Zutty.color6:       #52daf2
+Zutty.color14:      #00ffff
+!white
+Zutty.color7:       #f6f6f6
+Zutty.color15:      #ffffff
+
+!black
+scratchy.color0:       #1b1b1b
+scratchy.color8:       #000000
+!red
+scratchy.color1:       #fb5a47
+scratchy.color9:       #ff0000
+!green
+scratchy.color2:       #70e17b
+scratchy.color10:      #00ff00
+!yellow
+scratchy.color3:       #ffbe2e
+scratchy.color11:      #face00
+!blue
+scratchy.color4:       #97d4ea
+scratchy.color12:      #2491ff
+!magenta
+scratchy.color5:       #fd4496
+scratchy.color13:      #ff00ff
+!cyan
+scratchy.color6:       #52daf2
+scratchy.color14:      #00ffff
+!white
+scratchy.color7:       #f6f6f6
+scratchy.color15:      #ffffff

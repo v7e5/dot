@@ -1,0 +1,171 @@
+set anchorfind
+set findlen 1
+set noglobsearch
+set ignorecase
+set incsearch
+set smartcase
+set ignoredia
+set nosmartdia
+set wrapscan
+set nowrapscroll
+
+set autoquit
+set dircounts
+set dirfirst
+set nodrawbox
+#set errorfmt
+#set filesep
+set hidden
+#set hiddenfiles
+set noicons
+set ifs
+set info
+set nomouse
+set nonumber
+set period 0
+set preview
+set previewer
+set cleaner
+set promptfmt "\033[34;1m%w/\033[0m\033[1m%f\033[0m"
+set ratios '2:7'
+set norelativenumber
+set noreverse
+set scrolloff 0
+set shell 'zsh'
+set shellflag '-c'
+set shellopts '-eu'
+set sortby 'natural'
+set tabstop 2
+#set timefmt
+set truncatechar '*'
+set waitmsg 'hold'
+
+#map !
+#map "
+#map %
+#map &
+#map '
+#map ,
+map /
+#map :
+#map ;
+#map ?
+#map $
+map <a-b>
+map <a-c>
+map <a-d>
+map <a-f>
+map <a-l>
+map <a-t>
+map <a-u>
+map <backspace>
+map <backspace2>
+map <bs>
+map c
+map <c-a>
+map <c-d>
+map <c-j>
+map <c-k>
+map <c-l>
+map <c-n>
+map <c-p>
+map <c-r>
+map <c-t>
+map <c-u>
+map <c-w>
+map d
+map <delete>
+map <down>
+map e
+map <end>
+map <enter>
+map <esc>
+map f
+map F
+map gh
+map <home>
+map i
+map <left>
+map m
+map n
+map N
+map o
+map O
+map p
+map <pgdn>
+map <pgup>
+map r
+map <right>
+map sa
+map sc
+map se
+map sn
+map <space>
+map ss
+map st
+map <tab>
+map u
+map <up>
+map v
+map w
+map x
+map X
+map y
+map za
+map zh
+map zn
+map zr
+map zs
+map zt
+
+cmd open ${{
+  [[ -h ${f} ]] && f=$(readlink ${f})
+
+  [[ $(file -i ${f} | cut -d '=' -f 2) != binary ]] && vi ${f} && exit;
+
+  case $(file -b --mime-type ${f}) in
+    video/* | audio/*)
+      mpv ${f}
+      ;;
+    image/*)
+      feh --scale-down -FZ ${f};
+      ;;
+    application/pdf)
+      ff ${f};
+      ;;
+    *)
+      notify-send ' ' $(file --mime-type ${f});
+      ;;
+  esac
+}}
+
+cmd on-cd &{{
+    echo -n $PWD > /tmp/lf_current
+}}
+
+map h updir
+map j down
+map k up
+map l open
+
+map <c-e> half-down
+map <c-f> page-down
+map <c-y> half-up
+map <c-b> page-up
+
+map gg top
+map G bottom
+
+#map / find
+#map ? find-back
+#map n find-next
+#map N find-prev
+
+map / search
+map ? search-back
+map n search-next
+map N search-prev
+
+
+map q quit
+map <c-c> quit

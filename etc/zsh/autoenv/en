@@ -1,0 +1,3 @@
+autostash PATH=${PWD}/.env/bin:$PATH
+echo ${PWD}
+gs

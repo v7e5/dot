@@ -1,0 +1,3 @@
+if [[ (-z ${DISPLAY}) && (${XDG_VTNR} -eq 1) && (${EUID} -ne 0) ]]; then
+  exec startx 1> ~/.local/x.log 2>&1
+fi

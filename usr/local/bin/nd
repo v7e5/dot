@@ -1,0 +1,30 @@
+#!/usr/bin/zsh
+set -euo pipefail
+
+c='nvim -c "nnoremap q :qa!<CR>" -d'
+
+o() {
+  c=${c}'o'
+}
+
+typeset -A opts
+for k in ${(k)functions}; do
+  opts+=(["$k[1]"]=$k)
+done
+
+while getopts ${(j::k)opts} opt ${@}; do
+  $opts[$opt] ${@}
+done
+shift $((OPTIND -1))
+
+
+eval $(cat <<EOL
+${c} -- ${@}
+EOL
+)
+
+#eval ${c} -- ${@}
+
+exit
+nvim -c 'nnoremap q :qa!<CR>' -d 
+exit

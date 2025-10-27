@@ -1,0 +1,77 @@
+set anchorfind        # boolean  (default on)
+set dircounts         # boolean  (default off)
+set dirfirst          # boolean  (default on)
+set nodrawbox         # boolean  (default off)
+set noglobsearch      # boolean  (default off)
+set hidden            # boolean  (default off)
+set ignorecase        # boolean  (default on)
+set noignoredia       # boolean  (default off)
+set noincsearch       # boolean  (default off)
+set preview           # boolean  (default on)
+set noreverse         # boolean  (default off)
+set nosmartcase       # boolean  (default on)
+set nosmartdia        # boolean  (default off)
+set nowrapscan        # boolean  (default on)
+set nonumber          # boolean  (default off)
+set norelativenumber  # boolean  (default off)
+set findlen 0         # integer  (default 1) (zero to prompt until single match)
+set period 0          # integer  (default 0) (zero to disable periodic loading)
+set scrolloff 0       # integer  (default 0)
+set tabstop 8         # integer  (default 8)
+set filesep "\n"      # string   (default "\n")
+set ifs               # string   (default '') (not exported if empty)
+set previewer         # string   (default '') (not filtered if empty)
+set promptfmt "\033[34;1m%w/\033[0m\033[1m%f\033[0m"
+set shell 'zsh'       # string   (default 'sh')
+set sortby 'natural'  # string   (default 'natural')
+set timefmt           # string   (default 'Mon Jan _2 15:04:05 2006')
+#set ratios '1:2:3'    # string   (default '1:2:3')
+set ratios '2:7'    # string   (default '1:2:3')
+set info              # string   (default '')
+set shellopts '-eu'   # string   (default '')
+
+map <enter>
+map x
+map X
+map o
+map O
+map r
+map zh
+map zr
+map zn
+map zs
+map zt
+map za
+map sn
+map ss
+map st
+map gh
+map e
+map i
+map w
+
+cmd rename
+cmd trash
+cmd delete
+cmd extract
+cmd tar
+cmd zip
+
+cmd open ${{
+  if [[ -h ${f} ]]; then
+    f=$(readlink ${f})
+    echo -n ${___RFX370___} | xsel -b
+    vi -c 'let @/=@+' ${f};
+  fi
+}}
+
+cmd on-cd &{{
+    echo -n $PWD > /tmp/lf_current
+}}
+
+map <bs> set hidden!
+map <esc> quit
+map <c-c> quit
+map sn :set sortby natural; set info
+map ss :set sortby size; set info size
+map st :set sortby time; set info time

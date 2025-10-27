@@ -1,0 +1,6 @@
+evdev:input:b0011v0001p0001*
+  KEYBOARD_KEY_3a=leftctrl
+  KEYBOARD_KEY_29=esc
+  KEYBOARD_KEY_01=grave
+  KEYBOARD_KEY_b7=leftmeta
+  KEYBOARD_KEY_9d=leftmeta
