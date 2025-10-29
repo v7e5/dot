@@ -1,0 +1,62 @@
+Xft.dpi:157.3505121487356
+Xft.autohint: false
+Xft.hinting: true
+Xft.hintstyle: hintslight
+Xft.antialias: true
+Xft.rgba: rgb
+Xft.lcdfilter: lcddefault
+!
+!URxvt.keysym.Home: \033[1~
+!URxvt.keysym.End: \033[4~
+!URxvt.keysym.KP_Home: \033[1~
+!URxvt.keysym.KP_End:  \033[4~
+
+URxvt.perl-ext:
+URxvt.perl-ext-common:
+
+URxvt.font:     xft:Ubuntu Mono:style=Regular:pixelsize=14:antialias=true:hinting=true:hintstyle=hintslight
+URxvt.boldFont: xft:Ubuntu Mono:style=Bold:pixelsize=14:antialias=true:hinting=true:hintstyle=hintslight
+
+URxvt.transparent:          false
+URxvt.scrollBar:            false
+URxvt.scrollBar_right:      false
+URxvt.saveLines:            50000
+URxvt.cursorBlink:          false
+URxvt.scrollTtyOutput: 	    false
+URxvt.scrollWithBuffer:     true
+URxvt.scrollTtyKeypress:    true
+!! NEVER SET BORDERLESS TRUE
+URxvt.borderLess:           false
+URxvt.internalBorder:       0
+URxvt.externalBorder:       0
+!URxvt.keysym.C-u: command:\033]720;1\007
+!URxvt.keysym.C-i: command:\033]721;1\007
+ 
+URxvt.foreground:   #ffffff
+URxvt.background:   [100]#000000
+URxvt.cursorColor:  #ffd700
+
+!black
+URxvt.color0:       #1b1b1b
+URxvt.color8:       #000000
+!red
+URxvt.color1:       #fb5a47
+URxvt.color9:       #ff0000
+!green
+URxvt.color2:       #98d035
+URxvt.color10:      #00ff00
+!yellow
+URxvt.color3:       #fee685
+URxvt.color11:      #ffd700
+!blue
+URxvt.color4:       #97d4ea
+URxvt.color12:      #2491ff
+!magenta
+URxvt.color5:       #fd4496
+URxvt.color13:      #ff00ff
+!cyan
+URxvt.color6:       #52daf2
+URxvt.color14:      #00ffff
+!white
+URxvt.color7:       #f6f6f6
+URxvt.color15:      #ffffff
