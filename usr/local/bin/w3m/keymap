@@ -1,0 +1,216 @@
+###RESET
+keymap C-@ NULL
+keymap C-a NULL
+keymap C-b NULL
+keymap C-e NULL
+keymap C-f NULL
+keymap C-g NULL
+keymap C-h NULL
+keymap TAB NULL
+keymap C-j NULL
+keymap C-k NULL
+keymap C-l NULL
+keymap C-m NULL
+keymap C-n NULL
+keymap C-p NULL
+keymap C-q NULL
+keymap C-r NULL
+keymap C-s NULL
+keymap C-t NULL
+keymap C-u NULL
+keymap C-v NULL
+keymap C-w NULL
+keymap C-z NULL
+keymap SPC NULL
+keymap ! NULL
+keymap '"' NULL
+keymap # NULL
+keymap $ NULL
+keymap ( NULL
+keymap ) NULL
+keymap + NULL
+keymap , NULL
+keymap - NULL
+keymap . NULL
+keymap / NULL
+keymap : NULL
+keymap "." NULL
+keymap ";" NULL
+keymap < NULL
+keymap = NULL
+keymap > NULL
+keymap ? NULL
+keymap @ NULL
+keymap B NULL
+keymap E NULL
+keymap F NULL
+keymap G NULL
+keymap H NULL
+keymap I NULL
+keymap J NULL
+keymap K NULL
+keymap L NULL
+keymap M NULL
+keymap N NULL
+keymap O NULL
+keymap P NULL
+keymap Q NULL
+keymap R NULL
+keymap S NULL
+keymap T NULL
+keymap U NULL
+keymap V NULL
+keymap W NULL
+keymap Z NULL
+keymap [ NULL
+keymap ] NULL
+keymap \^ NULL
+keymap \\ NULL
+keymap a NULL
+keymap b NULL
+keymap c NULL
+keymap g NULL
+keymap h NULL
+keymap i NULL
+keymap j NULL
+keymap k NULL
+keymap l NULL
+keymap m NULL
+keymap n NULL
+keymap o NULL
+keymap p NULL
+keymap q NULL
+keymap r NULL
+keymap s NULL
+keymap t NULL
+keymap u NULL
+keymap v NULL
+keymap w NULL
+keymap x NULL
+keymap y NULL
+keymap z NULL
+keymap { NULL
+keymap | NULL
+keymap } NULL
+keymap M-TAB NULL
+keymap M-C-j NULL
+keymap M-C-m NULL
+keymap M-: NULL
+keymap M-< NULL
+keymap M-> NULL
+keymap M-I NULL
+keymap M-M NULL
+keymap M-W NULL
+keymap M-a NULL
+keymap M-b NULL
+keymap M-c NULL
+keymap M-e NULL
+keymap M-g NULL
+keymap M-k NULL
+keymap M-l NULL
+keymap M-m NULL
+keymap M-n NULL
+keymap M-o NULL
+keymap M-p NULL
+keymap M-s NULL
+keymap M-t NULL
+keymap M-u NULL
+keymap M-v NULL
+keymap M-w NULL
+keymap UP NULL
+keymap DOWN NULL
+keymap RIGHT NULL
+keymap LEFT NULL
+keymap M-[E NULL
+keymap M-[L NULL
+keymap M-[Z NULL
+keymap M-[1~ NULL
+keymap M-[2~ NULL
+keymap M-[4~ NULL
+keymap M-[5~ NULL
+keymap M-[6~ NULL
+keymap M-[28~ NULL
+
+keymap - TAB_GOTO file:/cgi-bin/srx.sh
+keymap f TAB_GOTO file:/cgi-bin/op.sh
+keymap \\ GOTO file:/cgi-bin/xtrn.sh
+keymap "'" COMMAND "SEARCH '\[[^\]]+\]';NEXT_RIGHT"
+
+keymap , TAB_MENU	
+
+
+keymap . SUBMIT
+keymap C-n SUBMIT 
+keymap ";" COMMAND "TAB_LINK; PREV_TAB"
+keymap 5 MARK_URL
+keymap u UP
+keymap p NEXT_TAB
+keymap [ PREV_TAB
+keymap ] NEXT_TAB
+keymap i NEXT
+keymap o PREV
+keymap { TAB_LEFT
+keymap } TAB_RIGHT
+keymap t NEW_TAB
+keymap q CLOSE_TAB
+keymap C-f NEXT_HALF_PAGE
+keymap C-b PREV_HALF_PAGE
+keymap SPC NEXT_PAGE
+keymap yy EXTERN_LINK
+keymap yu EXTERN
+
+keymap TAB NEXT_LINK
+#keymap M-[Z
+keymap w NEXT_WORD
+#keymap W PREV_WORD
+keymap C-e UP
+keymap C-w DOWN
+keymap h NEXT_LEFT_UP
+keymap j MOVE_DOWN
+keymap k MOVE_UP
+keymap l NEXT_RIGHT_DOWN
+
+keymap zz CENTER_V
+keymap ! OPTIONS
+keymap * REG_MARK
+keymap / ISEARCH
+keymap 0 LINE_BEGIN
+keymap 9 LINE_END
+keymap = GOTO_RELATIVE
+keymap ? ISEARCH_BACK
+keymap C-d COMMAND "ADD_BOOKMARK; NEXT_RIGHT_DOWN"
+keymap C-g PEEK
+keymap C-h HISTORY
+keymap C-j GOTO_LINK
+keymap C-l COMMAND "RESHAPE; REDRAW"
+keymap C-z INTERRUPT
+keymap G END
+keymap I INFO
+keymap N SEARCH_PREV
+keymap Q EXIT
+keymap Z REINIT
+keymap e EDIT_SCREEN
+keymap gg BEGIN
+keymap gh VIEW_BOOKMARK
+#keymap gh GOTO file:/sdcard/Android/x.html
+keymap n SEARCH_NEXT
+keymap r RELOAD
+keymap za CENTER_H
+
+
+#Pop up buffer-stack menu
+#keymap a SELECT_MENU
+##Pop up link element menu
+##keymap s LINK_MENU
+##Pop up menu for hyperlinks to browse to
+#keymap d LIST_MENU
+##Pop up menu to navigate between hyperlinks
+#keymap f MOVE_LIST_MENU
+##Pop up menu
+#keymap x MAIN_MENU
+##Pop up menu
+#keymap v MENU
+##Pop up accesskey menu
+#keymap m ACCESSKEY
+
+keymap v SOURCE

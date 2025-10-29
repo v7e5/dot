@@ -1,0 +1,12 @@
+menu Search
+  func "srx" GOTO "" "https://metasearch.nl/?q=%20"
+  func "rdt" GOTO "" "https://metasearch.nl/?q=%20site%3Areddit.com"
+  func "ats" GOTO "" "https://metasearch.nl/?q=%20site%3Awww.abovetopsecret.com"
+  func "hn" GOTO "" "https://metasearch.nl/?q=%20site%3Anews.ycombinator.com"
+  func "struf" GOTO "" "https://metasearch.nl/?q=%20site%3Awww.struff.com/vbulletin/"
+  func "yt" GOTO "" "https://metasearch.nl/?q=%20site%3Ayoutube.com"
+  func "wikipedia" GOTO "" "https://en.wikipedia.org/w/index.php?search="
+  func "wiktionary" GOTO "" "https://en.wiktionary.org/w/index.php?search"
+  nop	"------------------------------------------------------------------"
+  func "next" GOTO "" file:/cgi-bin/srx.sh
+end

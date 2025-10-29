@@ -1,0 +1,28 @@
+url "https://twitter.com/"
+substitute_url "https://mobile.twitter.com/"
+no_referer_from off
+no_referer_to off
+
+url "https://www.reddit.com/"
+substitute_url "https://teddit.net/"
+
+url "https://www.youtube.com/"
+substitute_url "https://invidious.snopyta.org/"
+
+url /^https:\/\/.*\.(mp4|m3u8).*$/i
+substitute_url "file:/cgi-bin/to.sh"
+
+url /^https:\/\/.*\/latest_version\?id=.*$/i
+substitute_url "file:/cgi-bin/to.sh"
+
+#url "https://youtu.be/"
+#substitute_url "file:/cgi-bin/yt.sh?"
+#
+#url "https://m.youtube.com/"
+#substitute_url "file:/cgi-bin/yt.sh?"
+#
+#url "https://www.youtube.com/"
+#substitute_url "file:/cgi-bin/yt.sh?"
+#
+#url /^https:\/\/.*\.wikipedia\.org/?i
+#user_agent "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/85.0.4183.121 Safari/537.36"

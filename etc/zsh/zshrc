@@ -109,9 +109,6 @@ bindkey '^J' lf_bind
 
 ..() {
   [[ -z "$1" ]] && cd ../ || cd "$1"
-
-  #if [[ "$1" == <-> ]]; then
-  #  cd $(repeat $1 printf "../")
 }
 
 ...() {
