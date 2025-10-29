@@ -21,20 +21,18 @@ configuration and plugin scripts.
   - Put this little snippet in your `zshrc` for easier directory navigation
 using `..` and `...`
     ```shell
-  # .. is like an alias for cd, e.g ".. some_directory"
-  # standalone .. moves up one level i.e. cd ..
-
-    ..() {
-      [[ -z "$1" ]] && cd ../ || cd "$1"
-    }
+     # .. is like an alias for cd, e.g ".. some_directory"
+     # standalone .. moves up one level i.e. cd ..
+      ..() {
+        [[ -z "$1" ]] && cd ../ || cd "$1"
+      }
   
-  # ... number moves up that many levels
-  # e.g: if you're in /usr/local/bin/abc and type ... 3, you'll move up 3 levels and land in /usr
-  # ... without any arguments works like "cd -", i.e. goes to previous working directory
-
-  ...() {
-      [[ -z "$1" ]] && cd - || cd $(repeat ${1} printf '../')
-  }
+     # ... number moves up that many levels
+     # e.g: if you're in /usr/local/bin/abc and type ... 3, you'll move up 3 levels and land in /usr
+     # ... without any arguments works like "cd -", i.e. goes to previous working directory
+     ...() {
+        [[ -z "$1" ]] && cd - || cd $(repeat ${1} printf '../')
+     }
     ```
 
 - [rxvt-unicode](https://wiki.archlinux.org/title/Rxvt-unicode) in daemon mode
